@@ -1,9 +1,23 @@
 :root {
   color-scheme: light;
-  font-family: Arial, Helvetica, sans-serif;
+  --font-ui: sans-serif;
+  --font-display: serif;
+  --bg: #f5efe4;
+  --surface: rgba(255, 250, 243, 0.72);
+  --surface-strong: #fff8f0;
+  --card: rgba(255, 248, 238, 0.9);
+  --card-strong: #fffdf9;
+  --ink: #1f1814;
+  --muted: #6c5a4f;
+  --line: rgba(63, 40, 26, 0.12);
+  --accent: #ab572b;
+  --accent-strong: #7b3512;
+  --accent-soft: rgba(171, 87, 43, 0.12);
+  --shadow: 0 30px 80px rgba(70, 41, 25, 0.12);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-ui);
   line-height: 1.5;
-  background: #f7f4ee;
-  color: #17120f;
 }
 
 * {
@@ -18,14 +32,27 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    radial-gradient(circle at top, rgba(196, 151, 91, 0.18), transparent 34%),
-    #f7f4ee;
+    radial-gradient(circle at top left, rgba(190, 111, 63, 0.22), transparent 30%),
+    radial-gradient(circle at 85% 10%, rgba(121, 84, 167, 0.09), transparent 24%),
+    linear-gradient(180deg, #f9f4ea 0%, #f1ebdf 42%, #f5efe4 100%);
 }
 
 a {
   color: inherit;
+  text-decoration: none;
 }
 
 main {
   min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(171, 87, 43, 0.18);
 }
