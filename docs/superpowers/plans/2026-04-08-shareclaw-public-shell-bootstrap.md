@@ -108,16 +108,21 @@ The repository is currently empty. The first implementation pass needs to create
 - Create: `packages/content/src/preview-listings.json`
 - Create: `packages/content/src/public-boundary.json`
 - Create: `packages/content/src/faq.json`
+- Create: `apps/web/vitest.config.ts`
+- Create: `apps/web/src/test/setup.ts`
+- Modify: `apps/web/package.json`
 
 **Test scenarios:**
 - The content package exports typed loaders for roadmap, preview listings, boundary copy, and FAQ.
 - Invalid content shape fails fast in tests before the app renders it.
 - Public content contains only external-facing language and no internal-research placeholders.
+- The repository can run a real failing component test instead of the temporary placeholder script from Task 1.
 
 - [ ] Define the shared content shapes in `packages/content/src/types.ts`.
 - [ ] Add JSON-backed public content files for roadmap snapshot, preview cards, boundary copy, and FAQ.
 - [ ] Add loader utilities that validate and normalize the JSON before export.
 - [ ] Export a stable content API from `packages/content/src/index.ts`.
+- [ ] Replace the temporary web `test` script with the smallest viable Vitest setup needed to run one real failing test.
 - [ ] Write the first failing content-contract test in `apps/web/src/features/home/__tests__/preview-and-roadmap.test.tsx` that expects the roadmap and preview data to render from the package.
 - [ ] Run: `pnpm --filter web test -- --runInBand preview-and-roadmap`
   Expected: fail because the web layer has not consumed the content package yet.
@@ -206,9 +211,7 @@ The repository is currently empty. The first implementation pass needs to create
 ## Task 6: Add Smoke Coverage and Authoring Guardrails
 
 **Files:**
-- Create: `apps/web/vitest.config.ts`
 - Create: `apps/web/playwright.config.ts`
-- Create: `apps/web/src/test/setup.ts`
 - Create: `apps/web/tests/homepage-smoke.spec.ts`
 - Modify: `README.md`
 
@@ -250,6 +253,7 @@ The repository is currently empty. The first implementation pass needs to create
 
 - Task 1 must finish before the rest.
 - Task 2 should finish before homepage sections consume any content.
+- Task 2 intentionally pulls the smallest viable Vitest setup forward so the first failing component test can run for real.
 - Tasks 3, 4, and 5 can proceed in order without introducing extra abstraction.
 - Task 6 should happen before any push or PR.
 - Task 7 can land at the end of the initial bootstrap or immediately after Task 2 if contributors are expected to join early.
