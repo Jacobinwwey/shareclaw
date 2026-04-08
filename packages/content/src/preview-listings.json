@@ -1,0 +1,25 @@
+{
+  "eyebrow": "Market Preview",
+  "title": "The first public shell focuses on clarity before automation",
+  "summary": "These previews describe the public-facing surfaces we can explain today without overpromising private or hosted capabilities.",
+  "listings": [
+    {
+      "slug": "repo-readiness",
+      "title": "Repo readiness snapshot",
+      "description": "Show the first public story around what a team can review before handing a repository into deeper setup work.",
+      "availability": "Planned for the first shell"
+    },
+    {
+      "slug": "guided-setup-outline",
+      "title": "Guided setup outline",
+      "description": "Present the early setup checkpoints in plain language so visitors can see the intended flow before live automation exists.",
+      "availability": "In active design"
+    },
+    {
+      "slug": "public-boundary-view",
+      "title": "Public boundary view",
+      "description": "Keep the public shell honest about what stays visible here and what still belongs to private implementation work.",
+      "availability": "Included in v0.1"
+    }
+  ]
+}

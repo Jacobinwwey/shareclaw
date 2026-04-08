@@ -1,0 +1,49 @@
+{
+  "eyebrow": "Roadmap Snapshot",
+  "title": "A public snapshot of what we are shipping next",
+  "summary": "This roadmap shows the next public-facing milestones without pretending the hosted product is already complete.",
+  "phases": [
+    {
+      "slug": "now",
+      "title": "Now",
+      "items": [
+        {
+          "title": "Public product shell",
+          "summary": "Ship a stable homepage that explains the product surface, roadmap, and boundaries."
+        },
+        {
+          "title": "Shared public content package",
+          "summary": "Keep roadmap, preview cards, and FAQ copy in one public-safe source."
+        }
+      ]
+    },
+    {
+      "slug": "next",
+      "title": "Next",
+      "items": [
+        {
+          "title": "Guided preview sections",
+          "summary": "Turn the public content contract into a clearer preview of the first user flows."
+        },
+        {
+          "title": "Boundary and FAQ drawers",
+          "summary": "Explain what the public shell covers and where private implementation work still stays offstage."
+        }
+      ]
+    },
+    {
+      "slug": "later",
+      "title": "Later",
+      "items": [
+        {
+          "title": "Broader public walkthroughs",
+          "summary": "Add richer examples once the first public flow is proven and accurate."
+        },
+        {
+          "title": "Authoring guidance",
+          "summary": "Document how future public updates stay aligned with the content boundary."
+        }
+      ]
+    }
+  ]
+}

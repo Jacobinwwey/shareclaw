@@ -1,0 +1,17 @@
+{
+  "title": "FAQ",
+  "items": [
+    {
+      "question": "What is Shareclaw shipping first?",
+      "answer": "The first public release is a product shell that explains the direction, the initial user-facing preview, and the current delivery boundary."
+    },
+    {
+      "question": "Does this repo include the full hosted product?",
+      "answer": "No. The public shell is intentionally narrower than the eventual product so it can stay accurate while the deeper implementation continues."
+    },
+    {
+      "question": "Why keep public content in a separate package?",
+      "answer": "A shared content package keeps the public copy consistent across the website and any future public mirrors without leaking private working notes."
+    }
+  ]
+}

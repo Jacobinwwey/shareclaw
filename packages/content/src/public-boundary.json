@@ -1,0 +1,20 @@
+{
+  "title": "Public boundary",
+  "summary": "Shareclaw publishes a clear public snapshot of the product surface while keeping unpublished analysis and sensitive implementation details outside this repository.",
+  "sections": [
+    {
+      "title": "What is public here",
+      "body": [
+        "Public product copy, roadmap snapshots, and FAQ answers that explain the first release.",
+        "A static-first product shell that helps people understand what Shareclaw is building."
+      ]
+    },
+    {
+      "title": "What stays out of this repo",
+      "body": [
+        "Unpublished comparisons, private research notes, and sensitive implementation details remain outside the public repository.",
+        "The public shell does not claim hosted one-click deployment before that capability exists."
+      ]
+    }
+  ]
+}
