@@ -1,17 +1,43 @@
 # shareclaw public
 
-This repository holds the public-facing `shareclaw` product shell. It is intentionally scoped to externally shareable product copy, UI scaffolding, and public implementation notes.
+This repository is the public-facing product shell for `shareclaw`. It is
+intentionally limited to externally shareable UI, public copy, and public
+implementation docs.
 
-Private research, unpublished strategy, and internal evaluation material do not belong in this repo.
+Private research, unpublished strategy, and internal evaluation material do not
+belong in this repo.
 
 ## Workspace
 
-- `apps/web`: the public Next.js App Router frontend that renders the product shell.
-- `packages/content`: the planned public content boundary for roadmap snapshots, preview data, and FAQ copy. It is documented now and will be added in a later task.
+- `apps/web`: public Next.js App Router frontend.
+- `packages/content`: public content boundary for roadmap snapshots, preview
+  listings, boundary copy, and FAQ data.
+- `docs/`: implementation-facing docs and contracts for public contributors.
 
-## Commands
+## Local setup
 
-- `pnpm dev`: start the public web app.
-- `pnpm lint`: run the web lint check.
-- `pnpm test`: run the current workspace test command.
-- `pnpm test:e2e`: run the current workspace end-to-end command.
+```bash
+pnpm install
+```
+
+## Run commands
+
+```bash
+pnpm dev
+pnpm lint
+pnpm test
+pnpm test:e2e
+pnpm --filter web build
+```
+
+## Privacy and boundary guardrails
+
+- Only publish content intended for external users.
+- Keep private analysis and internal strategic reasoning out of this repository.
+- Route all public copy through the shared content contract.
+
+See:
+
+- `docs/content-contract.md`
+- `docs/superpowers/specs/2026-04-08-shareclaw-public-product-shell-design.md`
+- `docs/superpowers/plans/2026-04-08-shareclaw-public-shell-bootstrap.md`
