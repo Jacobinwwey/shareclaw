@@ -4,6 +4,7 @@ const PORT = 4173;
 
 export default defineConfig({
   testDir: "./tests",
+  outputDir: ".playwright-artifacts/test-results",
   timeout: 30_000,
   expect: {
     timeout: 10_000,
