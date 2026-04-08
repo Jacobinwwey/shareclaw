@@ -2,6 +2,6 @@
 node_modules/
 .next/
 next-env.d.ts
-test-results/*
-!test-results/.gitkeep
-playwright-report/
+apps/web/test-results/*
+!apps/web/test-results/.gitkeep
+apps/web/playwright-report/
